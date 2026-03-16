@@ -1,0 +1,95 @@
+Database: C:\Users\BrunoTremblay\Work\VPRO_ACCESS\VPro64\VPro64.accdb
+Exported: 3/16/2026 9:37:12 AM
+Note: Join Type is the DEFAULT join used in new queries (INNER unless LEFT/RIGHT set)
+------------------------------------------------------------
+
+Relationship: Sample_EnvSample_Admin
+  Primary Table ? Field: Sample_Env (PlotNumber)
+  Foreign Table ? Field: Sample_Admin (Plot)
+  Cardinality:    One-to-One
+  Default Join:   INNER JOIN (only matches)
+  Enforced:       Yes
+  Cascade Update: Yes
+  Cascade Delete: Yes
+------------------------------------------------------------
+
+Relationship: Sample_EnvSample_Audit
+  Primary Table ? Field: Sample_Env (PlotNumber)
+  Foreign Table ? Field: Sample_Audit (PlotNumber)
+  Cardinality:    One-to-Many
+  Default Join:   INNER JOIN (only matches)
+  Enforced:       Yes
+  Cascade Update: Yes
+  Cascade Delete: Yes
+------------------------------------------------------------
+
+Relationship: Sample_EnvSample_Humus
+  Primary Table ? Field: Sample_Env (PlotNumber)
+  Foreign Table ? Field: Sample_Humus (PlotNumber)
+  Cardinality:    One-to-Many
+  Default Join:   INNER JOIN (only matches)
+  Enforced:       Yes
+  Cascade Update: Yes
+  Cascade Delete: Yes
+------------------------------------------------------------
+
+Relationship: Sample_EnvSample_Mineral
+  Primary Table ? Field: Sample_Env (PlotNumber)
+  Foreign Table ? Field: Sample_Mineral (PlotNumber)
+  Cardinality:    One-to-Many
+  Default Join:   INNER JOIN (only matches)
+  Enforced:       Yes
+  Cascade Update: Yes
+  Cascade Delete: Yes
+------------------------------------------------------------
+
+Relationship: Sample_EnvSample_Other
+  Primary Table ? Field: Sample_Env (PlotNumber)
+  Foreign Table ? Field: Sample_Other (PlotNumber)
+  Cardinality:    One-to-Many
+  Default Join:   INNER JOIN (only matches)
+  Enforced:       Yes
+  Cascade Update: Yes
+  Cascade Delete: Yes
+------------------------------------------------------------
+
+Relationship: Sample_EnvSample_Veg
+  Primary Table ? Field: Sample_Env (PlotNumber)
+  Foreign Table ? Field: Sample_Veg (PlotNumber)
+  Cardinality:    One-to-Many
+  Default Join:   INNER JOIN (only matches)
+  Enforced:       Yes
+  Cascade Update: Yes
+  Cascade Delete: Yes
+------------------------------------------------------------
+
+Relationship: Sample_HierarchySample_SU
+  Primary Table ? Field: Sample_Hierarchy (Name)
+  Foreign Table ? Field: Sample_SU (SiteUnit)
+  Cardinality:    One-to-Many
+  Default Join:   INNER JOIN (only matches)
+  Enforced:       No (no RI)
+  Cascade Update: No
+  Cascade Delete: No
+------------------------------------------------------------
+
+Relationship: Sample_LumpSample_Veg
+  Primary Table ? Field: Sample_Lump (SppCode)
+  Foreign Table ? Field: Sample_Veg (Species)
+  Cardinality:    One-to-Many
+  Default Join:   RIGHT JOIN (include all from foreign)
+  Enforced:       No (no RI)
+  Cascade Update: No
+  Cascade Delete: No
+------------------------------------------------------------
+
+Relationship: Sample_SUSample_Env
+  Primary Table ? Field: Sample_SU (PlotNumber)
+  Foreign Table ? Field: Sample_Env (PlotNumber)
+  Cardinality:    One-to-One
+  Default Join:   INNER JOIN (only matches)
+  Enforced:       No (no RI)
+  Cascade Update: No
+  Cascade Delete: No
+------------------------------------------------------------
+
